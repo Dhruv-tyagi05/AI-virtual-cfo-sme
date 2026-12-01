@@ -1,0 +1,14 @@
+{
+  "real_precision": 0.8125,
+  "real_recall": 0.8125,
+  "real_auc": 0.9257164808461978,
+  "feature_importance": {
+    "customer_historical_late_rate": 0.7706689472419705,
+    "Disputed_flag": 0.13324404187288452,
+    "InvoiceAmount": 0.06478897091279762,
+    "Paperless_flag": 0.031298039972347196,
+    "credit_terms_days": 0.0
+  },
+  "total_real_invoices": 2466,
+  "late_payment_rate": 0.35563665855636656
+}

@@ -1,0 +1,11 @@
+{
+  "synthetic_precision": 0.923728813559322,
+  "synthetic_recall": 0.7364864864864865,
+  "synthetic_f1": 0.8195488721804511,
+  "real_iso_precision": 0.27835051546391754,
+  "real_iso_recall": 0.27439024390243905,
+  "real_rf_precision": 0.923728813559322,
+  "real_rf_recall": 0.7364864864864865,
+  "total_real_transactions": 284807,
+  "total_real_fraud": 492
+}

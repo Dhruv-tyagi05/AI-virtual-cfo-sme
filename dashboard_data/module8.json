@@ -1,0 +1,12 @@
+{
+  "total_score": 64.7,
+  "rating": "Healthy",
+  "sub_scores": {
+    "profitability": 56.0,
+    "liquidity": 66.7,
+    "cash_flow": 71.4,
+    "debt": 39.2,
+    "revenue_growth": 90.7,
+    "expense_control": 72.4
+  }
+}

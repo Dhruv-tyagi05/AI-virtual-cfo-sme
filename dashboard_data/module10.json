@@ -1,0 +1,90 @@
+[
+  {
+    "category": "Vendor Payment",
+    "budget": 22351.0,
+    "actual": 36465.0,
+    "variance": 14115.0,
+    "variance_pct": 63.2,
+    "flag_overspend": 0
+  },
+  {
+    "category": "Software/SaaS",
+    "budget": 17870.0,
+    "actual": 22334.0,
+    "variance": 4465.0,
+    "variance_pct": 25.0,
+    "flag_overspend": 0
+  },
+  {
+    "category": "Office Supplies",
+    "budget": 25036.0,
+    "actual": 30960.0,
+    "variance": 5924.0,
+    "variance_pct": 23.7,
+    "flag_overspend": 0
+  },
+  {
+    "category": "Utilities",
+    "budget": 25482.0,
+    "actual": 30094.0,
+    "variance": 4612.0,
+    "variance_pct": 18.1,
+    "flag_overspend": 0
+  },
+  {
+    "category": "Salaries",
+    "budget": 27382.0,
+    "actual": 31410.0,
+    "variance": 4028.0,
+    "variance_pct": 14.7,
+    "flag_overspend": 0
+  },
+  {
+    "category": "Bank Charges",
+    "budget": 22991.0,
+    "actual": 24662.0,
+    "variance": 1671.0,
+    "variance_pct": 7.3,
+    "flag_overspend": 0
+  },
+  {
+    "category": "Meals & Entertainment",
+    "budget": 22834.0,
+    "actual": 23180.0,
+    "variance": 346.0,
+    "variance_pct": 1.5,
+    "flag_overspend": 0
+  },
+  {
+    "category": "Insurance",
+    "budget": 21283.0,
+    "actual": 18624.0,
+    "variance": -2659.0,
+    "variance_pct": -12.5,
+    "flag_overspend": 0
+  },
+  {
+    "category": "Travel",
+    "budget": 23339.0,
+    "actual": 19671.0,
+    "variance": -3668.0,
+    "variance_pct": -15.7,
+    "flag_overspend": 0
+  },
+  {
+    "category": "Marketing",
+    "budget": 21917.0,
+    "actual": 16752.0,
+    "variance": -5165.0,
+    "variance_pct": -23.6,
+    "flag_overspend": 0
+  },
+  {
+    "category": "Rent",
+    "budget": 27118.0,
+    "actual": 12158.0,
+    "variance": -14960.0,
+    "variance_pct": -55.2,
+    "flag_overspend": 0
+  }
+]

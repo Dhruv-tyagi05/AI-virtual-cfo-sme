@@ -1,0 +1,30 @@
+[
+  {
+    "timestamp": "2026-09-13 22:12:10",
+    "user": "dhruv",
+    "role": "owner",
+    "action": "view_fraud_alerts",
+    "result": "ALLOWED"
+  },
+  {
+    "timestamp": "2026-09-13 22:12:10",
+    "user": "ramesh",
+    "role": "employee",
+    "action": "view_fraud_alerts",
+    "result": "DENIED"
+  },
+  {
+    "timestamp": "2026-09-13 22:12:10",
+    "user": "priya",
+    "role": "accountant",
+    "action": "approve_expenses",
+    "result": "ALLOWED"
+  },
+  {
+    "timestamp": "2026-09-13 22:12:10",
+    "user": "guest_user",
+    "role": "viewer",
+    "action": "approve_expenses",
+    "result": "DENIED"
+  }
+]

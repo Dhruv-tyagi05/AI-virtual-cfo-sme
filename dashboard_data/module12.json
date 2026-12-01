@@ -1,0 +1,122 @@
+{
+  "top_customers": [
+    {
+      "Customer Name": "Tamara Chand",
+      "total_sales": 19052.218,
+      "total_profit": 8981.323900000001,
+      "num_orders": 5
+    },
+    {
+      "Customer Name": "Raymond Buch",
+      "total_sales": 15117.339,
+      "total_profit": 6976.0959,
+      "num_orders": 6
+    },
+    {
+      "Customer Name": "Sanjit Chand",
+      "total_sales": 14142.333999999999,
+      "total_profit": 5757.411899999999,
+      "num_orders": 9
+    },
+    {
+      "Customer Name": "Hunter Lopez",
+      "total_sales": 12873.297999999999,
+      "total_profit": 5622.4292000000005,
+      "num_orders": 6
+    },
+    {
+      "Customer Name": "Adrian Barton",
+      "total_sales": 14473.570999999998,
+      "total_profit": 5444.8055,
+      "num_orders": 10
+    },
+    {
+      "Customer Name": "Tom Ashbrook",
+      "total_sales": 14595.62,
+      "total_profit": 4703.7883,
+      "num_orders": 4
+    },
+    {
+      "Customer Name": "Christopher Martinez",
+      "total_sales": 8954.019999999999,
+      "total_profit": 3899.8903999999998,
+      "num_orders": 4
+    },
+    {
+      "Customer Name": "Keith Dawkins",
+      "total_sales": 8181.256,
+      "total_profit": 3038.6254,
+      "num_orders": 12
+    },
+    {
+      "Customer Name": "Andy Reiter",
+      "total_sales": 6608.448,
+      "total_profit": 2884.6208,
+      "num_orders": 6
+    },
+    {
+      "Customer Name": "Daniel Raglin",
+      "total_sales": 8350.868,
+      "total_profit": 2869.0759999999996,
+      "num_orders": 8
+    }
+  ],
+  "bottom_customers": [
+    {
+      "Customer Name": "Henry Goldwyn",
+      "total_sales": 3247.642,
+      "total_profit": -2797.9635000000003,
+      "num_orders": 12
+    },
+    {
+      "Customer Name": "Sharelle Roach",
+      "total_sales": 3233.481,
+      "total_profit": -3333.9144,
+      "num_orders": 5
+    },
+    {
+      "Customer Name": "Luke Foster",
+      "total_sales": 3930.5089999999996,
+      "total_profit": -3583.977,
+      "num_orders": 7
+    },
+    {
+      "Customer Name": "Grant Thornton",
+      "total_sales": 9351.212,
+      "total_profit": -4108.6589,
+      "num_orders": 3
+    },
+    {
+      "Customer Name": "Cindy Stewart",
+      "total_sales": 5690.054999999999,
+      "total_profit": -6626.389499999999,
+      "num_orders": 6
+    }
+  ],
+  "region_profit": [
+    {
+      "Region": "Central",
+      "Sales": 501239.8908,
+      "Profit": 39706.3625,
+      "profit_margin_pct": 7.9
+    },
+    {
+      "Region": "East",
+      "Sales": 678781.24,
+      "Profit": 91522.78,
+      "profit_margin_pct": 13.5
+    },
+    {
+      "Region": "South",
+      "Sales": 391721.905,
+      "Profit": 46749.4303,
+      "profit_margin_pct": 11.9
+    },
+    {
+      "Region": "West",
+      "Sales": 725457.8245,
+      "Profit": 108418.4489,
+      "profit_margin_pct": 14.9
+    }
+  ]
+}

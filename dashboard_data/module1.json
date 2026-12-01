@@ -1,0 +1,18 @@
+{
+  "accuracy_synthetic": 1.0,
+  "accuracy_real": 0.9753086419753086,
+  "categories": [
+    "Bank Charges",
+    "Utilities",
+    "Insurance",
+    "Marketing",
+    "Travel",
+    "Salaries",
+    "Meals & Entertainment",
+    "Office Supplies",
+    "Vendor Payment",
+    "Rent",
+    "Software/SaaS",
+    "Revenue/Sales"
+  ]
+}
