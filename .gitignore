@@ -1,0 +1,21 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Notebook / editor leftovers
+.ipynb_checkpoints/
+.vscode/
+
+# Large third-party datasets (download from Kaggle / Hugging Face instead, see README)
+real_data/
+notebooks/real_data/
+notebooks/dashboard_data/
+
+# Misc
+*.zip
+.env
+.DS_Store
