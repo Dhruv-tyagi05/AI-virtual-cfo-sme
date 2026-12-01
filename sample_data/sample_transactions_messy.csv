@@ -1,0 +1,16 @@
+date,description,amount,direction
+2026-02-01,UPI-ZOMATO-9931,25000,debit
+2026-02-02,UPI-ZOMATO-9931,25000,debit
+2026-02-03,unregistered vendor 47,88000,debit
+2026-02-04,CUSTOMER PAYMENT INV-2001,50000,credit
+2026-02-05,office rent,25000,debit
+2026-02-06,OFFSHORE SERVICES LTD,120000,debit
+2026-02-07,staples office depot,600,debit
+2026-02-08,CASH ADVANCE CO,50000,debit
+2026-02-09,mobile recharge jio,499,debit
+2026-02-10,CUSTOMER PAYMENT INV-2002,47000,credit
+2026-02-11,salary transfer,45000,debit
+2026-02-12,XYZ CONSULTANCY,95000,debit
+2026-02-13,uber ride,280,debit
+2026-02-14,electricity board payment,3900,debit
+2026-02-15,CUSTOMER PAYMENT INV-2003,100000,credit
